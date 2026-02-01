@@ -12,6 +12,7 @@ cd service-a
 go run .
 ```
 Service A will start on localhost:8080
+![](screenshots/1.png)
 
 ### Start Service B (Client) in a new terminal
 ```bash
@@ -19,6 +20,7 @@ cd service-b
 go run .
 ```
 Service B will start on localhost:8081
+![](screenshots/2.png)
 
 ## Testing
 
@@ -52,6 +54,7 @@ Expected output (HTTP 503):
   "error": "Get \"http://127.0.0.1:8080/echo?msg=hello\": dial tcp 127.0.0.1:8080: connect: connection refused"
 }
 ```
+![Failure Response](screenshots/3png)
 
 ![Failure Response](screenshots/failure.png)
 
