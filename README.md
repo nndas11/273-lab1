@@ -54,7 +54,7 @@ Expected output (HTTP 503):
   "error": "Get \"http://127.0.0.1:8080/echo?msg=hello\": dial tcp 127.0.0.1:8080: connect: connection refused"
 }
 ```
-![Failure Response](screenshots/3png)
+![](screenshots/3.png)
 
 ![Failure Response](screenshots/failure.png)
 
