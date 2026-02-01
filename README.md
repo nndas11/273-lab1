@@ -37,6 +37,8 @@ Expected output:
 }
 ```
 
+![Success Response](screenshots/success.png)
+
 ### Failure Case
 Stop Service A (Ctrl+C), then run the same curl command:
 ```bash
@@ -50,6 +52,8 @@ Expected output (HTTP 503):
   "error": "Get \"http://127.0.0.1:8080/echo?msg=hello\": dial tcp 127.0.0.1:8080: connect: connection refused"
 }
 ```
+
+![Failure Response](screenshots/failure.png)
 
 ## What Makes This Distributed?
 
